@@ -1,0 +1,3 @@
+*.mp3
+*.pdf
+src/pdf_to_mp3/__pycache__/**
